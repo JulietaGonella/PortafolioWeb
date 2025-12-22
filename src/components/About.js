@@ -8,6 +8,9 @@ function About() {
         Busco seguir creciendo como desarrolladora y aplicar mis conocimientos
         en proyectos reales.
       </p>
+      <p>
+        Código de este portfolio: <a href="https://github.com/JulietaGonella/PortafolioWeb.git" target="_blank"> GitHub 🔗</a>
+      </p>
     </section>
   );
 }
