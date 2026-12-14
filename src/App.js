@@ -11,17 +11,16 @@ function App() {
   return (
     <>
       <Header />
-      <div className="container">
+      <main className="container">
         <Hero />
         <Projects />
         <Skills />
         <About />
         <Contact />
-      </div>
+      </main>
       <Footer />
     </>
   );
 }
-
 
 export default App;

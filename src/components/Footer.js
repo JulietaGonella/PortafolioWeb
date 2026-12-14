@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="footer">
-      <p>© 2025 Julieta Gonella | Todos los derechos reservados</p>
+      <p>© {new Date().getFullYear()} Julieta Gonella · Villa María, Córdoba, Argentina</p>
     </footer>
   );
 }

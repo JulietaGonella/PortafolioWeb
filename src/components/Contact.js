@@ -1,28 +1,14 @@
-function Contact() { 
+function Contact() {
   return (
-    <section id="contact" className="contact">
+    <section id="contact" className="section contact">
       <h2>Contacto</h2>
-      <p>📧 juligonella@gmail.com</p>
-      <p>
-        💼 <a 
-          href="https://www.linkedin.com/in/julieta-gonella-0aa0341a6?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B3xwixycxS5y2C%2Fjvbn9Xmg%3D%3D"
-          target="_blank" 
-          rel="noopener noreferrer"
-        >
-          LinkedIn
-        </a>
-      </p>
-      <p>
-        🐙 <a 
-          href="https://github.com/JulietaGonella"
-          target="_blank" 
-          rel="noopener noreferrer"
-        >
-          GitHub
-        </a>
-      </p>
+      <p className="section-sub">¿Tenés una oportunidad o querés charlar? Escribime.</p>
+      <div className="buttons center">
+        <a className="btn btn-primary" href="mailto:juligonella@gmail.com">juligonella@gmail.com</a>
+        <a className="btn btn-ghost" href="https://www.linkedin.com/in/julieta-gonella-0aa0341a6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a className="btn btn-ghost" href="https://github.com/JulietaGonella" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
     </section>
   );
 }
-
 export default Contact;

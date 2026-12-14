@@ -1,0 +1,5 @@
+Cómo usarlo: copiá estas carpetas encima de las de tu proyecto (src/ y public/) y reemplazá los archivos.
+- src/components/*.js, src/App.js, src/App.css, src/index.css, src/App.test.js: reemplazan a los actuales.
+- src/assets/profile.jpeg: foto nueva tipo carnet (reemplaza la anterior).
+- public/cv.pdf: tu CV para el botón "Descargar CV".
+Después: git add . && git commit -m "Nuevo diseño" && git push (Vercel se actualiza solo).
