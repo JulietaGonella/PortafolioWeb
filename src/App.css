@@ -29,7 +29,7 @@ nav a:hover { color: var(--accent); }
 .lead { color: var(--muted); max-width: 52ch; margin: 0 0 1.8rem; font-size: 1.05rem; }
 .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
 .hero-photo {
-  width: 260px; height: 260px; object-fit: cover; object-position: center 20%;
+  width: 260px; height: 260px; object-fit: cover; object-position: center;
   border-radius: 50%; border: 6px solid var(--surface); box-shadow: var(--shadow);
 }
 
@@ -94,3 +94,6 @@ nav a:hover { color: var(--accent); }
   .about-grid { grid-template-columns: 1fr; }
   nav { gap: 0.9rem; }
 }
+
+.card .points { margin: 0 0 1rem; padding-left: 1.1rem; color: var(--muted); font-size: 0.92rem; }
+.card .points li { margin-bottom: 0.3rem; }

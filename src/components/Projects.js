@@ -22,12 +22,19 @@ const proyectos = [
     ],
   },
   {
-    nombre: 'SmartDrop – Sistema inteligente de delivery',
-    etiqueta: 'Tesis',
-    descripcion: 'Proyecto de tesis enfocado en la optimización logística de pedidos multiorigen mediante inteligencia artificial. Incluye análisis, diseño de arquitectura, documentación técnica y visualización de métricas operativas.',
-    tecnologias: ['IA', 'Optimización de rutas', 'UX/UI', 'Looker Studio'],
+    nombre: 'SmartDrop – Plataforma de delivery multiorigen',
+    etiqueta: 'Tesis · Full stack',
+    descripcion: 'Plataforma web que permite comprar en varios comercios desde un mismo lugar y recibir todo en una sola entrega, con un único repartidor. Nació como proyecto de tesis para resolver un problema de la última milla: al comprar en distintos locales lo habitual es hacer pedidos separados, con varias entregas y recorridos poco coordinados. Desarrollé el sistema (frontend, backend y base de datos) y su documentación de arquitectura.',
+    puntos: [
+      'Pedido multiorigen: productos de distintos locales en una sola compra.',
+      'Asignación de un repartidor y recolección coordinada en varios locales.',
+      'Paneles diferenciados para cliente, local, repartidor y administrador.',
+      'Seguimiento de estados del pedido y del recorrido en el mapa.',
+      'Diseñado para optimizar rutas de recolección y entrega mediante IA.',
+    ],
+    tecnologias: ['React', 'Node.js', 'Express', 'MySQL', 'Optimización de rutas'],
     links: [
-      { label: 'Ver tablero', primary: true, url: 'https://lookerstudio.google.com/s/g791joclGCY' },
+      { label: 'Ver código', primary: true, url: 'https://github.com/JulietaGonella/Practica-Profecionalizante-2' }
     ],
   },
 ];
@@ -43,6 +50,11 @@ function Projects() {
             <span className="tag">{p.etiqueta}</span>
             <h3>{p.nombre}</h3>
             <p>{p.descripcion}</p>
+            {p.puntos && (
+              <ul className="points">
+                {p.puntos.map((x) => <li key={x}>{x}</li>)}
+              </ul>
+            )}
             <ul className="chips" aria-label="Tecnologías">
               {p.tecnologias.map((t) => <li key={t}>{t}</li>)}
             </ul>
